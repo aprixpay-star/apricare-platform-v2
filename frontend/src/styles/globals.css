@@ -1,0 +1,16 @@
+/* frontend/src/styles/globals.css */
+
+@import "tailwindcss";
+
+/* Customizações (opcional) */
+@theme {
+  --color-primary-50: #f0f9ff;
+  --color-primary-500: #0ea5e9;
+  --color-primary-600: #0284c7;
+  --color-success-50: #f0fdf4;
+  --color-success-500: #22c55e;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+}
